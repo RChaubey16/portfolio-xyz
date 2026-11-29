@@ -330,6 +330,67 @@
   ],
   "projects": [
     {
+      "id": "apexgpt",
+      "image": {
+        "src": "/images/projects/apexgpt.png",
+        "alt": "ApexGPT Formula 1 chat assistant interface"
+      },
+      "status": {
+        "text": "All Systems Running",
+        "className": "status-live"
+      },
+      "title": "ApexGPT",
+      "description": "A Formula 1 chat assistant covering every season from 1950 to 2025, built on hybrid RAG. Stats questions are answered with validated SQL over structured race data. Story questions are answered from curated Wikipedia articles using vector and full-text search plus a reranker, with every fact cited. Answers stream in, and a live season page shows standings, the next race countdown and decided champions. It runs entirely on free-tier LLMs (Groq, Gemini, OpenRouter) with automatic fallback.",
+      "techStack": [
+        {
+          "id": "nextjs",
+          "tech": "Next.js",
+          "imageUrl": {
+            "light": "https://icon.icepanel.io/Technology/svg/Next.js.svg",
+            "dark": "/icons/tech/nextjs-dark-icon.png"
+          },
+          "imageAltText": "Next.js logo"
+        },
+        {
+          "id": "fastapi",
+          "tech": "FastAPI",
+          "imageUrl": {
+            "light": "https://icon.icepanel.io/Technology/svg/FastAPI.svg",
+            "dark": "https://icon.icepanel.io/Technology/svg/FastAPI.svg"
+          },
+          "imageAltText": "FastAPI logo"
+        },
+        {
+          "id": "python",
+          "tech": "Python",
+          "imageUrl": {
+            "light": "https://icon.icepanel.io/Technology/svg/Python.svg",
+            "dark": "https://icon.icepanel.io/Technology/svg/Python.svg"
+          },
+          "imageAltText": "Python logo"
+        },
+        {
+          "id": "postgresql",
+          "tech": "PostgreSQL",
+          "imageUrl": {
+            "light": "https://icon.icepanel.io/Technology/svg/PostgresSQL.svg",
+            "dark": "https://icon.icepanel.io/Technology/svg/PostgresSQL.svg"
+          },
+          "imageAltText": "PostgreSQL logo"
+        }
+      ],
+      "links": [
+        {
+          "href": "https://github.com/RChaubey16/apexgpt",
+          "icon": "GithubIcon"
+        },
+        {
+          "href": "https://apexgpt.ruturaj.xyz/",
+          "icon": "Globe"
+        }
+      ]
+    },
+    {
       "id": "neuron",
       "image": {
         "src": "/images/projects/neuron.png",

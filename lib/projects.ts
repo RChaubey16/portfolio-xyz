@@ -6,7 +6,7 @@ export const projects: ProjectData[] =
 
 // Only these projects are shown; others stay in config but are hidden
 const FEATURED_PROJECT_IDS = [
-  "neuron",
+  "apexgpt",
   "echo",
   "roast-my-drupal",
   "what-the-hex",
