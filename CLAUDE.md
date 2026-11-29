@@ -104,5 +104,5 @@ types/
 ## Deployment
 
 - Hosted on **Vercel**
-- Live site: `https://ruturajchaubey.com`
-- GitHub repo: `https://github.com/RChaubey16/ruturaj-xyz`
+- Live site: `https://www.ruturaj.xyz` (`ruturaj.xyz` redirects to `www`)
+- GitHub repo: `https://github.com/RChaubey16/portfolio-xyz`

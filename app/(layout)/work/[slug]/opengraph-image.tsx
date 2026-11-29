@@ -89,7 +89,7 @@ export default async function OgImage({
         {summary.length > 160 ? "…" : ""}
       </p>
       <p style={{ fontSize: "18px", color: "#52525b", margin: 0 }}>
-        ruturajchaubey.com
+        ruturaj.xyz
       </p>
     </div>,
     { ...size },
