@@ -377,6 +377,24 @@
             "dark": "https://icon.icepanel.io/Technology/svg/PostgresSQL.svg"
           },
           "imageAltText": "PostgreSQL logo"
+        },
+        {
+          "id": "coolify",
+          "tech": "Coolify",
+          "imageUrl": {
+            "light": "/icons/tech/coolify.svg",
+            "dark": "/icons/tech/coolify.svg"
+          },
+          "imageAltText": "Coolify logo"
+        },
+        {
+          "id": "github-actions",
+          "tech": "GitHub Actions",
+          "imageUrl": {
+            "light": "https://icon.icepanel.io/Technology/svg/GitHub-Actions.svg",
+            "dark": "https://icon.icepanel.io/Technology/svg/GitHub-Actions.svg"
+          },
+          "imageAltText": "GitHub Actions logo"
         }
       ],
       "links": [
@@ -386,6 +404,121 @@
         },
         {
           "href": "https://apexgpt.ruturaj.xyz/",
+          "icon": "Globe"
+        }
+      ]
+    },
+    {
+      "id": "neuron",
+      "image": {
+        "src": "/images/projects/neuron.png",
+        "alt": "Neuron email notification API with a queue-backed worker"
+      },
+      "status": {
+        "text": "Under Development",
+        "className": "status-dev"
+      },
+      "title": "Neuron",
+      "description": "A notification service with a simple API: send an email with one request and get a message ID back straight away, while a queue-backed worker delivers it in the background. Failed sends are retried with exponential backoff, permanent errors like an invalid address stop at once, and every message keeps a timeline of each attempt you can check through the API. An Idempotency-Key header makes retries safe, so a client that resends a request never sends the same email twice. API keys are stored only as hashes, the dashboard uses Google sign-in, and CI runs every test against real Postgres and Redis before anything merges. Email goes through Resend in production, and SMS is next.",
+      "techStack": [
+        {
+          "id": "nestjs",
+          "tech": "NestJS",
+          "imageUrl": {
+            "light": "https://icon.icepanel.io/Technology/svg/Nest.js.svg",
+            "dark": "https://icon.icepanel.io/Technology/svg/Nest.js.svg"
+          },
+          "imageAltText": "NestJS logo"
+        },
+        {
+          "id": "typescript",
+          "tech": "TypeScript",
+          "imageUrl": {
+            "light": "https://icon.icepanel.io/Technology/svg/TypeScript.svg",
+            "dark": "https://icon.icepanel.io/Technology/svg/TypeScript.svg"
+          },
+          "imageAltText": "TypeScript logo"
+        },
+        {
+          "id": "nextjs",
+          "tech": "Next.js",
+          "imageUrl": {
+            "light": "https://icon.icepanel.io/Technology/svg/Next.js.svg",
+            "dark": "/icons/tech/nextjs-dark-icon.png"
+          },
+          "imageAltText": "Next.js logo"
+        },
+        {
+          "id": "postgresql",
+          "tech": "PostgreSQL",
+          "imageUrl": {
+            "light": "https://icon.icepanel.io/Technology/svg/PostgresSQL.svg",
+            "dark": "https://icon.icepanel.io/Technology/svg/PostgresSQL.svg"
+          },
+          "imageAltText": "PostgreSQL logo"
+        },
+        {
+          "id": "prisma",
+          "tech": "Prisma",
+          "imageUrl": {
+            "light": "/icons/tech/prisma.svg",
+            "dark": "/icons/tech/prisma-white.svg"
+          },
+          "imageAltText": "Prisma logo"
+        },
+        {
+          "id": "redis",
+          "tech": "Redis",
+          "imageUrl": {
+            "light": "https://icon.icepanel.io/Technology/svg/Redis.svg",
+            "dark": "https://icon.icepanel.io/Technology/svg/Redis.svg"
+          },
+          "imageAltText": "Redis logo"
+        },
+        {
+          "id": "resend",
+          "tech": "Resend",
+          "imageUrl": {
+            "light": "/icons/tech/resend.svg",
+            "dark": "/icons/tech/resend-white.svg"
+          },
+          "imageAltText": "Resend logo"
+        },
+        {
+          "id": "docker",
+          "tech": "Docker",
+          "imageUrl": {
+            "light": "https://icon.icepanel.io/Technology/svg/Docker.svg",
+            "dark": "https://icon.icepanel.io/Technology/svg/Docker.svg"
+          },
+          "imageAltText": "Docker logo"
+        },
+        {
+          "id": "coolify",
+          "tech": "Coolify",
+          "imageUrl": {
+            "light": "/icons/tech/coolify.svg",
+            "dark": "/icons/tech/coolify.svg"
+          },
+          "imageAltText": "Coolify logo"
+        },
+        {
+          "id": "github-actions",
+          "tech": "GitHub Actions",
+          "imageUrl": {
+            "light": "https://icon.icepanel.io/Technology/svg/GitHub-Actions.svg",
+            "dark": "https://icon.icepanel.io/Technology/svg/GitHub-Actions.svg"
+          },
+          "imageAltText": "GitHub Actions logo"
+        }
+      ],
+      "links": [
+        {
+          "href": "https://github.com/RChaubey16/neuron",
+          "icon": "GithubIcon"
+        },
+        {
+          "href": "https://neuron.ruturaj.xyz/",
           "icon": "Globe"
         }
       ]
